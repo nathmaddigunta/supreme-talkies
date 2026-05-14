@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+body {
+  background-color: #111111;
+  color: #f1f1f1;
+  font-family: 'Inter', sans-serif;
+}
+input, select, textarea {
+  background-color: #1A1A1A;
+  border: 1px solid #2A2A2A;
+  color: #f1f1f1;
+  border-radius: 6px;
+  padding: 10px 12px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #F97316;
+}
+label {
+  display: block;
+  font-size: 0.75rem;
+  color: #9CA3AF;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
